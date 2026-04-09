@@ -37,7 +37,12 @@ seoyoung327@naver.com
 - TensorFlow Developer Certificate
 
 ## 수상
-- 데이터 분석 경진대회 우수상 
+- 데이터 분석 경진대회 우수상
+
+## 관련 링크
+- [GitHub](https://github.com/HSY-0000)
+- [Future CV](https://hsy-0000.github.io/Future-CV/)
+
 
 
 
